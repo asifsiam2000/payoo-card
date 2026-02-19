@@ -12,7 +12,7 @@ document.getElementById('login-btn').addEventListener("click", function () {
     if (contactNumber === '01851517634' && pin === '1234') {
         alert("login Successfull");
         // window.location.replace("/home.html");
-        window.location.assign("/home.html");
+        window.location.assign("home.html");
     }
     else {
         alert("login Failed");
